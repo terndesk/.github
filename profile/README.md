@@ -7,6 +7,6 @@ Terndesk is a keyboard-first desktop email client for Linux, macOS and Windows. 
 - Pricing: [terndesk.com/pricing](https://terndesk.com/pricing)
 - Downloads: [latest release](https://github.com/terndesk/tern-releases/releases/latest)
 - Homebrew: `brew install --cask terndesk/tap/terndesk`
-- Video: [watch on YouTube](https://youtu.be/bJha9c6WFKs)
+- Video: [watch on YouTube](https://youtu.be/SWGhmQ59D98)
 
 Questions? Write to [hello@terndesk.com](mailto:hello@terndesk.com).
